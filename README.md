@@ -40,6 +40,8 @@ I'm a technology professional with 14+ years of experience in IT service managem
 
 I'm interested in learning from and collaborating with developers who build practical tools for IT operations, automation, governance and responsible AI. Feedback and suggestions are welcome through the relevant project's GitHub issues.
 
+**Professional profile:** [LinkedIn — Suresh Mohan](https://www.linkedin.com/in/sureshmohanrao/)
+
 ---
 
 *Build useful tools. Test them. Document them. Protect data. Learn continuously.*
