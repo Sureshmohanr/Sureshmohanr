@@ -14,10 +14,11 @@ I'm a technology professional with 14+ years of experience in IT service managem
 
 **Certifications:** ITIL 4 and Certified ScrumMaster (CSM).
 
-## Featured project
+## Featured projects
 
 | Project | Description | Technology |
 | --- | --- | --- |
+| [ServiceOps Studio](https://github.com/Sureshmohanr/-open-itsm-toolkit/tree/main/apps/service-ops-studio) | Independent local-first service operations workbench: 25 typed registers, evidence and freeze checks, dependency impact, calendar, 12 read-only advisers, and optional local AI. Early single-user demonstration with synthetic data. | Python, SQLite, JavaScript |
 | [Open ITSM Toolkit](https://github.com/Sureshmohanr/-open-itsm-toolkit) | Independent, dependency-free utilities for incident prioritisation, change risk assessment, elapsed SLA checks and change success-rate calculations. Includes synthetic examples and automated tests. | Python, GitHub Actions |
 | [AI Context Optimizer](https://github.com/Sureshmohanr/ai-context-optimizer) | Offline, focused source context selection with approximate budgets and security-aware filtering. | Python, GitHub Actions |
 | [ITSM Governance skill](https://github.com/Sureshmohanr/-open-itsm-toolkit/tree/main/skills/itsm-governance) | Independent ITIL 4-aligned skill with operational playbooks and all 34 practice areas. | Agent skills, Markdown |
