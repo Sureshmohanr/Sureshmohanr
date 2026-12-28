@@ -14,14 +14,31 @@ I'm a technology professional with 14+ years of experience in IT service managem
 
 **Certifications:** ITIL 4 and Certified ScrumMaster (CSM).
 
-## Featured projects
+## Open-source projects
 
-| Project | Description | Technology |
-| --- | --- | --- |
-| [ServiceOps Studio](https://github.com/Sureshmohanr/-open-itsm-toolkit/tree/main/apps/service-ops-studio) | Independent local-first service operations workbench: 25 typed registers, evidence and freeze checks, dependency impact, calendar, 12 read-only advisers, and optional local AI. Early single-user demonstration with synthetic data. | Python, SQLite, JavaScript |
-| [Open ITSM Toolkit](https://github.com/Sureshmohanr/-open-itsm-toolkit) | Independent, dependency-free utilities for incident prioritisation, change risk assessment, elapsed SLA checks and change success-rate calculations. Includes synthetic examples and automated tests. | Python, GitHub Actions |
-| [AI Context Optimizer](https://github.com/Sureshmohanr/ai-context-optimizer) | Offline, focused source context selection with approximate budgets and security-aware filtering. | Python, GitHub Actions |
-| [ITSM Governance skill](https://github.com/Sureshmohanr/-open-itsm-toolkit/tree/main/skills/itsm-governance) | Independent ITIL 4-aligned skill with operational playbooks and all 34 practice areas. | Agent skills, Markdown |
+My portfolio currently contains two distinct public project repositories. The Open ITSM Toolkit contains several related components; they are not separate repositories.
+
+### 1. [Open ITSM Toolkit](https://github.com/Sureshmohanr/-open-itsm-toolkit)
+
+**Practical tools for IT service management, service governance and responsible AI.**
+
+For ITSM practitioners, service managers, developers and learners who want transparent, testable operational workflows.
+
+| Component within this repository | What it does |
+| --- | --- |
+| [ServiceOps Studio](https://github.com/Sureshmohanr/-open-itsm-toolkit/tree/main/apps/service-ops-studio) | Flagship local-first ITSM application with 25 record types, change and incident review, asset and configuration context, 12 deterministic advisers, six guided agent goals, cited knowledge retrieval and protected local roles. |
+| [Python ITSM utilities](https://github.com/Sureshmohanr/-open-itsm-toolkit/tree/main/itsm_toolkit) | Dependency-free functions for incident prioritisation, illustrative change risk, elapsed SLA checks and change success rates. |
+| [ITSM Governance skill](https://github.com/Sureshmohanr/-open-itsm-toolkit/tree/main/skills/itsm-governance) | Independent ITIL 4-aligned guidance, operational playbooks and learning resources across the 34 practice areas. |
+
+**Technology:** Python, SQLite, JavaScript, Markdown and GitHub Actions. Studio uses synthetic examples for local learning and experimentation; it is not a production ITSM platform.
+
+### 2. [AI Context Optimizer](https://github.com/Sureshmohanr/ai-context-optimizer)
+
+**A separate, offline Python CLI for more focused AI coding context.**
+
+Designed for developers who want to select relevant source files and excerpts within an estimated context budget, with security-aware filtering and a reviewable output. It does not change AI subscription limits or guarantee token savings.
+
+**Technology:** Python and GitHub Actions.
 
 ## Technology interests
 
