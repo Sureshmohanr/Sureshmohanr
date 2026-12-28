@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Suresh Mohan 👋
 
-<!--
-**Sureshmohanr/Sureshmohanr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ITSM Technology Leader | AI & Automation Builder | Open-source learner**
 
-Here are some ideas to get you started:
+Based in Singapore 🇸🇬
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a technology professional with 14+ years of experience in IT service management, technology governance and service delivery. I enjoy turning operational challenges into practical, secure and well-documented tools. I'm building my open-source portfolio at the intersection of ITSM, AI and automation.
+
+## What I work on
+
+- **IT service management:** change enablement, incident and problem management, service delivery, asset management and continuous improvement.
+- **Technology governance:** risk assessment, release readiness, operational metrics and process standardisation.
+- **AI and automation:** AI-assisted workflows, agents, Model Context Protocol (MCP), analytics and low-code development.
+
+**Certifications:** ITIL 4 and Certified ScrumMaster (CSM).
+
+## Featured project
+
+| Project | Description | Technology |
+| --- | --- | --- |
+| [Open ITSM Toolkit](https://github.com/Sureshmohanr/-open-itsm-toolkit) | Independent, dependency-free utilities for incident prioritisation, change risk assessment, elapsed SLA checks and change success-rate calculations. Includes synthetic examples and automated tests. | Python, GitHub Actions |
+
+## Technology interests
+
+| Domain | Tools and topics |
+| --- | --- |
+| ITSM and workflow | ServiceNow, BMC Remedy, Power Automate, Power Apps |
+| Data and reporting | SQL, Excel, Power BI |
+| Development and AI | Python, JavaScript, TypeScript, AI agents, MCP |
+| Engineering practices | Git, GitHub Actions, testing, documentation, secure development |
+
+## My 2027 open-source roadmap
+
+- Improve Open ITSM Toolkit with configurable rules, documentation and useful examples.
+- Explore AI context optimisation and independent ITSM MCP tooling.
+- Contribute focused bug fixes, tests and documentation to other open-source projects.
+- Share practical lessons on responsible AI and technology operations.
+
+## Let's connect
+
+I'm interested in learning from and collaborating with developers who build practical tools for IT operations, automation, governance and responsible AI. Feedback and suggestions are welcome through the relevant project's GitHub issues.
+
+---
+
+*Build useful tools. Test them. Document them. Protect data. Learn continuously.*
+
+All projects on this profile are independent personal work. No employer-owned source code, proprietary procedures, credentials or confidential business information are included.
