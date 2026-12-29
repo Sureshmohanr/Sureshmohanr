@@ -4,7 +4,7 @@
 
 Based in Singapore 🇸🇬
 
-I'm a technology professional with 14+ years of experience in IT service management, technology governance and service delivery. I enjoy turning operational challenges into practical, secure and well-documented tools. I'm building my open-source portfolio at the intersection of ITSM, AI and automation.
+I'm a technology professional with 15+ years of experience in IT service management, technology governance and service delivery. I enjoy turning operational challenges into practical, secure and well-documented tools. I'm building my open-source portfolio at the intersection of ITSM, AI and automation.
 
 ## What I work on
 
@@ -12,7 +12,6 @@ I'm a technology professional with 14+ years of experience in IT service managem
 - **Technology governance:** risk assessment, release readiness, operational metrics and process standardisation.
 - **AI and automation:** AI-assisted workflows, agents, Model Context Protocol (MCP), analytics and low-code development.
 
-**Certifications:** ITIL 4 and Certified ScrumMaster (CSM).
 
 ## Open-source projects
 
